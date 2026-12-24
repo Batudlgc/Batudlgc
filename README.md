@@ -11,7 +11,7 @@ I work where finance and software meet. I like problems where the hard part is k
 **[qlab](https://github.com/Batudlgc/qlab)**: a quant research framework where the validation layer comes before the strategy layer.
 - Embargoed walk-forward, locked holdout, mandatory transaction costs, every trial logged, deflated Sharpe
 - Point-in-time universes, survivorship checks, a limit-order-book simulator, a pre-registered test of a popular trading heuristic
-- Main lesson: across 66 momentum configurations the best out-of-sample Sharpe of 0.91 deflates to 0.05 once you count the trials
+- Main lesson: the best of 66 configurations had an out-of-sample Sharpe of 0.91. Judged alone, that is 99% confidence in a real edge; counting all 66 trials, 5%
 
 **[Munich First 90](https://munichfirst90.com)**: a live guide to the first 90 days of German bureaucracy for international students in Munich.
 - 17 sourced steps in dependency order, with how to get each appointment; English, Deutsch, Türkçe
